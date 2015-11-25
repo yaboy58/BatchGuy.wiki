@@ -32,12 +32,16 @@ Coming soon!
 ## The Application
 * [Menu Screen](#menu-screen)
 * [Settings Screen](#settings-screen)
+* [Create Eac3to Batch File Screen](#create-eac3to-batch-file-screen)
 
 ## Menu Screen
-Coming soon!
+This is the main screen and allows the user to navigate to each screen.  The items on the menu are ordered based upon the natural steps the user would perform in order ie extract streams from Blu-ray disc(s), create (.avs) files and then apply x264 encode settings.
 
 ## Settings Screen
-Coming soon!
+This screen allows the user to save the location of executables like eac3to and vfw4x264.  Certain screens require these settings to be set before you can use them.
+
+## Create Eac3to Batch File Screen
+Using eac3to.exe, this screen is used to load ripped Blu-ray disc(s) information and allows the user to pick which Blu-ray summary items they want to rip.  After all relevant information is chosen on this screen and the Blu-ray Title Info Screen, this screen will output a (.bat) file that will have the eac3to arguments to extract all the streams chosen.  It will place each "episode" in its own folder if the user chose to <i>"Directory Per Episode"</i>, denoted as exx ie e01, e02, etc etc or in a single directory if the user chose <i>"Single Directory"</i>.  Video files will be denoted as encodexx.mkv, chapters will be chapterxx.txt, subtitles will be the languagexx.sup and audio will be languagexx and the correct audio extension ie english01.ac3.
 
 ## Installation
 Coming soon!
