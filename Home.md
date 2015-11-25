@@ -8,7 +8,7 @@ Coming soon!
 Coming soon!
 
 ## The Application
-* [Settings Screen](#settings)
+* [Settings Screen](#settings-screen)
 10987654321
 10987654321
 10987654321
@@ -150,7 +150,7 @@ Coming soon!
 10987654321
 10987654321
 
-## Settings
+## Settings Screen
 Coming soon!
 
 ## Installation
