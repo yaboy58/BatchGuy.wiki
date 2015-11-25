@@ -33,6 +33,8 @@ Coming soon!
 * [Menu Screen](#menu-screen)
 * [Settings Screen](#settings-screen)
 * [Create Eac3to Batch File Screen](#create-eac3to-batch-file-screen)
+* [Blu-ray Title Info Screen](#blu-ray-title-info-screen)
+* [Create AviSynth Files Screen](#create-avisynth-files-screen)
 
 ## Menu Screen
 This is the main screen and allows the user to navigate to each screen.  The items on the menu are ordered based upon the natural steps the user would perform in order ie extract streams from Blu-ray disc(s), create (.avs) files and then apply x264 encode settings.
@@ -42,6 +44,13 @@ This screen allows the user to save the location of executables like eac3to and 
 
 ## Create Eac3to Batch File Screen
 Using eac3to.exe, this screen is used to load ripped Blu-ray disc(s) information and allows the user to pick which Blu-ray summary items they want to rip.  After all relevant information is chosen on this screen and the Blu-ray Title Info Screen, this screen will output a (.bat) file that will have the eac3to arguments to extract all the streams chosen.  It will place each "episode" in its own folder if the user chose to <i>"Directory Per Episode"</i>, denoted as exx ie e01, e02, etc etc or in a single directory if the user chose <i>"Single Directory"</i>.  Video files will be denoted as encodexx.mkv, chapters will be chapterxx.txt, subtitles will be the languagexx.sup and audio will be languagexx and the correct audio extension ie english01.ac3.
+
+## Blu-ray Title Info Screen
+When the user double-clicks on an item in the Disc Summary Grid on the Create Eac3to Batch File Screen, the user will be presented with this screen.  This screen allows the user to select video, audio, subtitle and chapter information they would like to extract.
+
+## Create AviSynth Files Screen
+This screen will allow the user to apply global AviSynth settings to each episode.  It has very limited AviSynth scripting and FFVideoSource is the default video filter.  The user will specify the location that the (.avs) files will be created, the number of files (episodes) and can enter AviSynth scripting.  Each (.avs) file will point the FFVideoSource video location as <i>"output_directory_selected\exx\encodexx.mkv"</i>.
+
 
 ## Installation
 Coming soon!
