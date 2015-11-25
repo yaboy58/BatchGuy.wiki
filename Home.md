@@ -19,7 +19,12 @@ Next, BatchGuy will allow you to drag and drop AviSynth scripts (.avs) into the 
 Many encoders like to view and/or save summary x264 (.log) information but if you have 26 episodes worth of (.log) files as an example, it is very tedious to compile all of this informmation yourself.  The x264 Log File Selection and Summary Display Screens makes this task a breeze.  Just drag and drop your x264 (.log) files into the selection grid and press the <i>"view logs"</i> button and BatchGuy will grab the I, P, B Frame, Consecutive B-Frames and Encoded Frames sections of each of the x264 log files in your batch and display it.  You can then modify the text and copy it to your clipboard.
 
 ## Blu-ray Encoder Work Flow
-Coming soon!
+Blu-ray encoders typically follow a specific worflow when encoding.  The workflow can be generally described as follows:
+
+1. Extract Blu-ray tracks
+2. Test different x264 and AviSynth settings on a sample of the extracted video
+3. Create AviSynth scripts for each extracted video
+4. Create x264 scripts for each extracted video
 
 ## Remuxing Blu-ray Discs
 Coming soon!
