@@ -30,6 +30,8 @@ From this point of view, the encoder will generally not care what the extracted 
 
 For these reasons, this is why you should view BatchGuy as an encoding workflow process.  BatchGuy will name the extracted Blu-ray tracks and AviSynth files for you as the encoder goes through the encoding workflow.  Once the encoder is ready to encode the extracted video files, the encoder can use the Create x264 Batch File Screen to specify the encoded video and x264 (.log) file names.
 
+Also, this is why when you use the Create eac3to Batch File Screen and Create AviSynth Files Screen you need to choose the same output directory and output directory option for both screens.  For example, if you chose Directory Per Episode on the Create eac3to Batch File Screen, you will need to choose Directory Per Episode and the same output directory on the Create AviSynth Files Screen because BatchGuy will expect to find the files it extracted in the individual episode directories ie e01, e02, e03 etc etc.
+
 ## Remuxing Blu-ray Discs
 Coming soon!
 
