@@ -35,7 +35,7 @@ Also, this is why when you use the Create eac3to Batch File Screen and Create Av
 ## Remuxing Blu-ray Discs
 BatchGuy was created to assist encoders with batch encoding of Blu-ray discs.  For now, BatchGuy will not have any feature that integrates with MKVMerge.  The main issue is that BatchGuy doesn't want to be a substitute for MKVMergeGUI when MKVMergeGUI already has a batch feature for muxing extracted Blu-ray disc tracks.
 
-However, remuxers can use the Create eac3to Batch File Screen to extract Blu-ray tracks and specify the naming convention that should be used for each track to make it easier to remux the files using MKVMergeGUI.
+However, remuxers can use the Create eac3to Batch File Screen to extract Blu-ray tracks and specify the naming convention that should be used for each track to make it easier to remux the files using MKVMergeGUI.  Remuxers just need to check the Extract For Remux checkbox on the screen and enter information such as season name, season number etc etc and tracks will be extracted and saved based upon the information entered.
 
 ## The Application
 * [Menu Screen](#menu-screen)
