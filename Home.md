@@ -66,7 +66,12 @@ This screen allows the user to associate (.avs) files created with encode names 
 This screen allows the user to drag and drop x264 (.log) files onto the grid.  The user can choose some simple bbcode formatting and view the I, P, B, Consecutive-B Frames and Encoded Frames section of each x264 (.log) file, modify the information and copy it to the clipboard.
 
 ## Installation
-Coming soon!
+Unzip the BatchGuy folder to any location of your choosing.  With the introduction of BatchGuy Version 1.2, the user can save settings, so it is best to keep the BatchGuy.exe in the BatchGuy folder, which is where the settings file <i>(config.batchGuySettings)</i> and the error log will be saved.  However, a shortcut to the BatchGuy.exe can be placed anywhere.
 
 ## Requirements
-Coming soon!
+* Coming soon!
+* Windows 7, 8.1 x64
+* .Net Framework 4.5+
+* eac3to
+* vfw4x264
+* AviSynth 2.5+ and all relevant plugins
