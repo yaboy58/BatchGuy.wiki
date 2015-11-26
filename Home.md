@@ -74,7 +74,7 @@ Unzip the BatchGuy folder to any location of your choosing.  With the introducti
 
 ## Requirements
 * Windows 7, 8.1 x64
-* .Net Framework 4.5+
+* Microsoft .Net Framework 4.5+
 * eac3to
 * vfw4x264
 * AviSynth 2.5+ and all relevant plugins
