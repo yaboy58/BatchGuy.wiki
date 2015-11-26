@@ -73,7 +73,6 @@ This screen allows the user to drag and drop x264 (.log) files onto the grid.  T
 Unzip the BatchGuy folder to any location of your choosing.  With the introduction of BatchGuy Version 1.2, the user can save settings, so it is best to keep the BatchGuy.exe in the BatchGuy folder, which is where the settings file <i>(config.batchGuySettings)</i> and the error log will be saved.  However, a shortcut to the BatchGuy.exe can be placed anywhere.
 
 ## Requirements
-* Coming soon!
 * Windows 7, 8.1 x64
 * .Net Framework 4.5+
 * eac3to
