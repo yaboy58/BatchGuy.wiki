@@ -1,5 +1,5 @@
 ## Batch encoding with BatchGuy
-In this tutorial, I will be showing how to use BatchGuy to help assist you in encoding Blu-rays.
+In this tutorial, I will be demonstrating how to use BatchGuy to help assist you in encoding Blu-rays.
 
 ## Requirements
 <ul>
