@@ -1,9 +1,10 @@
 ## Remuxing Blu-ray discs with BatchGuy and MKVToolNixGUI
-In this How To, I will be showing you how to remux Blu-ray disc with BatchGuy and MKVToolNixGUI.
+In this tutorial, I will be showing you how to remux Blu-ray disc with BatchGuy and MKVToolNixGUI.
 
 ## Requirements
 * BatchGuy
 * MKVToolNixGUI v8.6.0+
+* Ripped Blu-ray discs
 
 ## Tutorial
 1. Open up BatchGuy and on the main menu, choose Create eac3to Batch File
