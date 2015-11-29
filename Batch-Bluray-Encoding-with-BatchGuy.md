@@ -7,6 +7,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 <li>Microsoft .Net Framework 4.5+</li>
 <li>eac3to</li>
 <li>vfw4x264</li>
+<li>x264</li>
 <li>AviSynth 2.5+ and all relevant plugins</li>
 <li>Ripped Blu-ray discs</li>
 </ul>
