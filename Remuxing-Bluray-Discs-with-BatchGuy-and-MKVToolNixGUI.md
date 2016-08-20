@@ -47,5 +47,5 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 14. Find the mkvmerge (.bat) file BatchGuy created and double-click it to start remuxing the Blu-ray tracks
 ![mkvmerge Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxMKVMergeBatchFileDirectory.png)
 
-13. Once the mkvmerge (.bat) file has completed remuxing the Blu-ray files, navigate to the the directory that you chose to output the files and see the remuxed files 
+15. Once the mkvmerge (.bat) file has completed remuxing the Blu-ray files, navigate to the the directory that you chose to output the files and see the remuxed files 
 ![BatchGuy Remuxed Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxRemuxedFilesDirectory.png)
