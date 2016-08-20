@@ -31,6 +31,8 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 9. Enter in the episode name (optional)
 
 10. Choose the video, audio, subtitles and chapters <i>(at least 1 of these must be chosen)</i> and press the update button on the bottom right of the screen
+
+11. Enter the MKVToolNix Track Name, Language, Default Track Flag and Forced Track Flag on the right of the screen <b></i>(BatchGuy will attempt to set the language automatically based upon the eac3to information.  The English audio default track flag will be defaulted to "yes" and all other audio and subtitles will be defaulted to "no" and the forced track flag will be set to "no")</i></b>.  
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxBlu-rayTitleInfoScreen.png)
 
 11. On the Create eac3to Batch File Screen, click the Create eac3to Batch File button on the bottom right of the screen
