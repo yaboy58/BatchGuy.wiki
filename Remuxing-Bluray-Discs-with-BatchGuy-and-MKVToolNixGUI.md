@@ -17,7 +17,7 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 
 3. Choose whether you want BatchGuy to extract the files in a single directory or in a directory per episode, based upon the episode number you specify <b><i>(for this tutorial, directory per episode has been chosen)</i></b>
 
-4. Check the Extract for Remux checkbox at the top of the screen and enter in your remux naming conventions
+4. Check the Extract for Remux checkbox at the top of the screen and enter in your remux naming conventions, the mkvemerge batch file location and the mkvmerge output directory 
 
 5. Drag and Drop your Blu-ray discs onto the first grid and select the discs you would like to extract
 
