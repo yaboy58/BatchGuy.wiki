@@ -1,5 +1,5 @@
-## Remuxing Blu-ray discs with BatchGuy and MKVToolNixGUI
-In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy and MKVToolNixGUI.
+## Remuxing Blu-ray discs with BatchGuy
+In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 
 ## Requirements
 <ul>
@@ -35,24 +35,17 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 11. Enter the MKVToolNix Track Name, Language, Default Track Flag and Forced Track Flag on the right of the screen <b></i>(BatchGuy will attempt to set the language automatically based upon the eac3to information.  The English audio default track flag will be defaulted to "yes" and all other audio and subtitles will be defaulted to "no" and the forced track flag will be set to "no")</i></b>.  
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxBlu-rayTitleInfoScreen.png)
 
-11. On the Create eac3to Batch File Screen, click the Create eac3to Batch File button on the bottom right of the screen
+11. On the Create eac3to Batch File Screen, click the Create eac3to Batch File button and then click the Create mkvmerge Batch File button on the bottom right of the screen
 
-12. Find the (.bat) file BatchGuy created and double-click it to start extracting the Blu-ray tracks
+12. Find the eac3to (.bat) file BatchGuy created and double-click it to start extracting the Blu-ray tracks
 ![eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxEac3ToBatchFileDirectory.png)
 
 13. After the Blu-ray files have been extracted, find the extracted files (in this example a directory per episode) 
 ![BatchGuy Episode Folders](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxEpisodeFoldersDirectory.png)
 ![BatchGuy Episode Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxEpisodeFilesDirectory.png)
 
-14. Open up MKVToolNixGUI and drag and drop the contents of e01 into Files window <i>(tip: drag the (.mkv) file into the window first so the output file name will default to this file name)</i>
-![MKVToolNixGUI Merge Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxMKVToolNixGUIMergeScreen.png)
+14. Find the mkvmerge (.bat) file BatchGuy created and double-click it to start remuxing the Blu-ray tracks
+![mkvmerge Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxMKVMergeBatchFileDirectory.png)
 
-15. Enter in any relevant properties on the right, choose an output location and if want, you can select the Output tab and choose the Chapter file BatchGuy extracted for episode 01
-
-16. Click the Add to job queue button at the bottom of the screen and repeat steps 14-15 for the other episodes
-
-17. Once you have done this, press the job queue item on the left side of the screen and under the Job queue menu at the top, choose start all pending jobs
-![MKVToolNixGUI Job Queue Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxMKVToolNixGUIJobQueueScreen.png)
-
-18. Once MKVToolNixGUI has finished, navigate to the remux output directory and see your remuxes
-![Remuxed Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxRemuxFilesDirectory.png)
+13. Once the mkvmerge (.bat) file has completed remuxing the Blu-ray files, navigate to the the directory that you chose to output the files and see the remuxed files 
+![BatchGuy Remuxed Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxRemuxedFilesDirectory.png)
