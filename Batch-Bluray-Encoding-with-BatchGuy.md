@@ -26,6 +26,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 ## Tutorial 
 1. Open up BatchGuy and choose Settings.  Ensure that all of the exe paths have been specified, set your default BluRay Title Info audio input/output mappings, and defaults for audio and subtitle language and mkvemerge.
+<br>
 ![BatchGuy Settings Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png)
 
 2. Open up BatchGuy and choose Create eac3to Batch File
@@ -41,15 +42,19 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 </ul>
 
 3. On this screen, you will enter the episode number <b><i>(you must tell BatchGuy the correct episode number)</i></b> and select video, audio, subtitles, chapters and specify mkvmerge options.  You can also add external subtitles but you probably want to do this later in the work flow.  After you have entered all relevant information, press the update button
+<br>
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBlu-rayTitleInfoScreen.png)
 
 4. After you have completed entering all the summary item information, save the information by using the menu at the upper left part of the screen.  You will use the (.batchGuyEac3toSettings) throughout the BatchGuy encoding work flow.  After you have saved the information on the screen, press the Create eac3to Batch File button at the bottom of the Create eac3to Batch File Screen
+<br>
 ![Create eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateEac3ToBatchFileScreen.png)
 
 5. Find the eac3to (.bat) file BatchGuy created and double-click it to start extracting the Blu-ray tracks
+<br>
 ![eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEac3ToBatchFileDirectory.png)
 
 6. After the eac3to (.bat) file completes, you should see folders named e01, e02 etc etc containing the extracted Blu-ray tracks
+<br>
 ![Episode Folders](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEpisodeFolders.png)
 
 7. As an encoder, you will want to test different AviSynth and x264 settings on a sample of one of the video tracks, for brevity, this step will be skipped
