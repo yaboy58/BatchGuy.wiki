@@ -66,7 +66,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 9. The Create AviSynth Files Screen will be disabled when you first open the screen.  You will want to use the menu located in the upper left part of the screen or drag and drop the (.batchGuyEac3toSettings) file that you saved on the Create eac3to Batch File Screen to load the screen
 
-10. Once the screen has loaded, select the directory where you want the (.avs) files to be saved.  The Directory Type, (.mkv) Files Directory and Number of Files are already filled in based upon the information you provided on the Create eac3to Batch File Screen.  We chose Directory Per Episode on the Create eac3to Batch File Screen, so when you start encoding your files, BatchGuy will expect to find the folder structure <b><i>output_directory\e##</i></b> and a file <b><i>video##.mkv</i></b>.  If I would have chosen Single Directory on the Create eac3to Batch File Screen, BatchGuy would have expected to find a file <b><i>video##.mkv</i></b> in the eac3to output directory root
+10. Once the screen has loaded, select the directory where you want the (.avs) files to be saved.  The Directory Type, (.mkv) Files Directory and Number of Files are already filled in based upon the information you provided on the Create eac3to Batch File Screen.  We chose Directory Per Episode on the Create eac3to Batch File Screen, so when you start encoding your files, BatchGuy will expect to find the folder structure <b><i>output_directory\episode##</i></b> and a file <b><i>video##.mkv</i></b>.  If I would have chosen Single Directory on the Create eac3to Batch File Screen, BatchGuy would have expected to find a file <b><i>video##.mkv</i></b> in the eac3to output directory root
 
 11. Now, select a Video Filter and enter in AviSynth scripts into the AviSynth Template, save the (.batchGuyEac3toSettings) file and press the Create AviSynth (.avs) Files button at the bottom right of the screen.  You should now see(.avs) files created in the directory you chose.
 <br><br>
@@ -83,7 +83,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 14. Once the screen has loaded, choose the directory where you would like to save the x264 batch file
 
 15. Next, if you want the x264 (.log) files to go to a different directory, just check 
-the Save (.log) file to a different directory checkbox and specify the directory.  I chose Directory Per Episode on the Create eac3to Batch File Screen, so the (.mkv) and (.log) files would go into <b><i>output_directory\e##</i></b>.  
+the Save (.log) file to a different directory checkbox and specify the directory.  I chose Directory Per Episode on the Create eac3to Batch File Screen, so the (.mkv) and (.log) files would go into <b><i>output_directory\episode##</i></b>.  
 
 16. Next, specify if you want BatchGuy to ignore internal subtitles when creating the mkvmerge file.  When this option is checked, even if the internal subtitles on the BluRay Title Info Screen is checked, it will be ignored when the mkvemerge batch file is created.  Most people use software to OCR the internal Blu-ray PGS subtitles and will want to use those instead of the internal subtitles
 
