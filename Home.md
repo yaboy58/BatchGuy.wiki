@@ -1,18 +1,18 @@
 ## Overview
- **BatchGuy**, in a nutshell allows you to choose ripped Blu-ray dics on your hard drive, pick the chapters, video, audio and subtitles, mkvmerge options, external subtitles, specify what episode number they are and will create a eac3to batch file (.bat) that you can run to extract all the streams.  The streams will be placed in directory of your choosing.  If you chose to save the streams to a single directory, all the files will be extracted to one directoy.  If you chose to save to a directory per episode, the files for each episode will be extracted to the directory you chose and inside of a folder named "e" plus the episode number the user specified for the Blu-ray title using the Blu-ray Title Information Screen ie e01, e02 etc etc.
+ **BatchGuy**, in a nutshell allows you to choose ripped Blu-ray dics on your hard drive, pick the chapters, video, audio and subtitles, mkvmerge options, external subtitles, specify what episode number they are and will create a eac3to batch file (.bat) that you can run to extract all the streams.  The streams will be placed in directory of your choosing.  If you chose to save the streams to a single directory, all the files will be extracted to one directory.  If you chose to save to a directory per playlist, the files for each episode will be extracted to the directory you chose and inside of a folder named "episode" plus the episode number the user specified for the Blu-ray title using the Blu-ray Title Information Screen ie episode01, episode02 etc etc.
 
 
 After you have extracted all of your files using the eac3to Batch File that BatchGuy created, BatchGuy will allow you create AviSynth Script files (.avs) for all of your extracted video streams (.mkv).  You just tell BatchGuy where you would like to output the scripts, specify some limited AviSynth syntax for each video ie cropping, resizing etc etc and how many video streams (.mkv) you have.  BatchGuy will then create an AviSynth Script file for each video stream ie video01.avs, video02.avs etc etc and each script file will have the same AviSynth syntax.
 
 <b>The video stream (.mkv) location for the video filter you choose will be set to:</b>
-* <i>output_directory_selected\exx\videoxx.mkv</i>, for <u>Directory Per Episode</u>
-* <i>output_directory_selected\videoxx.mkv</i>, for <u>Single Directory</u>
+* <i>output_directory_selected\episode##\video##.mkv</i>, for <u>Directory Per Playlist</u> (<b>if you chosen to remux for a movie, the folder name will be movie##</b>)
+* <i>output_directory_selected\video##.mkv</i>, for <u>Single Directory</u>
 
 
 Next, BatchGuy will allow you to drag and drop AviSynth scripts (.avs) into the application.  The user can then associate each AviSynth Script file with a title the user enters and choose the Blu-ray episode number.  Next, the user to double-click each (.avs) Script File and add external subtitles, if necessary.  After this, the user can specify x264 settings to apply to all video streams (.mkv) and create a batch file (.bat) that the user can run to encode all extracted videos (.mkv), using the AviSynth scripts created (.avs) and the x264 settings specified.  
 
 <b>x264 --output and log parameters will be set to:</b>
-* <i>output_directory_selected\exx\encode_name_specified.mkv</i> and <i>output_directory_selected\exx\encode_name_specified.log</i>, for <u>Directory Per Episode</u>
+* <i>output_directory_selected\episode##\encode_name_specified.mkv</i> and <i>output_directory_selected\episode##\encode_name_specified.log</i>, for <u>Directory Per Playlist</u>
 * <i>output_directory_selected\encode_name_specified.mkv</i> and <i>output_directory_selected\encode_name_specified.log</i>, for <u>Single Directory</u>
 
 After you have finished encoding all episodes using the x264 Batch File that BatchGuy created for you, you can then create an mkvmerge Batch File that will use mkvmerge to mux the encoded video, extracted subtitles, audio, chapters and external subtitles into a (.mkv) file per episode.
@@ -52,13 +52,13 @@ This screen allows the user to save the location of executables like eac3to and 
 ## Create Eac3to Batch File Screen
 Using eac3to.exe, this screen is used to load ripped Blu-ray disc(s) information and allows the user to pick which Blu-ray summary items they want to rip.  After all relevant information is chosen on this screen and the Blu-ray Title Info Screen, this screen will output a (.bat) file that will have the eac3to arguments to extract all the streams chosen.  
 
-It will place each "episode" in its own folder if the user chose to <i>"Directory Per Episode"</i>, denoted as exx ie e01, e02, etc etc or in a single directory if the user chose <i>"Single Directory"</i>.  Video files will be denoted as videoxx.mkv, chapters will be chapterxx.txt, subtitles will be the languagexx.sup and audio will be languagexx and the correct audio extension ie english01.ac3.
+It will place each "episode" in its own folder if the user chose to <i>"Directory Per Playlist"</i>, denoted as e## ie episode01, episode02, etc etc or in a single directory if the user chose <i>"Single Directory"</i>.  Video files will be denoted as video##.mkv, chapters will be chapter##.txt, subtitles will be the language##.sup and audio will be language## and the correct audio extension ie english01.ac3.
 
 ## Blu-ray Title Info Screen
 When the user double-clicks on an item in the Disc Summary Grid on the Create Eac3to Batch File Screen, the user will be presented with this screen.  This screen allows the user to select video, audio, subtitle and chapter information they would like to extract.  Users can also specify mkvmerge options and add external subtitles on this screen.
 
 ## Create AviSynth Files Screen
-This screen will allow the user to apply global AviSynth settings to each episode.  It has very limited AviSynth scripting and FFVideoSource is the default video filter.  The user will specify the location that the (.avs) files will be created, the number of files (episodes) and can enter AviSynth scripting.  Each (.avs) file will point the FFVideoSource video location as <i>"output_directory_selected\exx\encodexx.mkv"</i>.  The (.avs) files the user creates will have the naming convention of video01.avs, video02.avs etc etc.
+This screen will allow the user to apply global AviSynth settings to each episode.  It has very limited AviSynth scripting and FFVideoSource is the default video filter.  The user will specify the location that the (.avs) files will be created, the number of files (episodes) and can enter AviSynth scripting.  Each (.avs) file will point the FFVideoSource video location as <i>"output_directory_selected\episode##\encode##.mkv"</i>.  The (.avs) files the user creates will have the naming convention of video01.avs, video02.avs etc etc.
 
 ## Create x264 Batch File Screen
 This screen allows the user to associate (.avs) files created with encode names and to apply global x264 settings to each (.avs) file.  The user does this by dragging and dropping the (.avs) files that they created on the Create AviSynth Files Screen onto the x264 Batch File Screen Grid and entering in an encode name for each (.avs) file in the grid.  The encode name is used for the x264 video and log file output names during encoding.  When the user chooses to create the (.bat) file, a (.bat) file will be created containing x264 settings for each (.avs) file.  This screen screen also allows the user to create a mkvmerge Batch File to mux in the encoded video, extracted audio, subtitles, chapters and any external subtitles the user added per episode.
