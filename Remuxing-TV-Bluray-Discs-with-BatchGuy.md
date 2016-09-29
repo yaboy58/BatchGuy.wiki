@@ -1,5 +1,5 @@
 ## Remuxing Blu-ray discs with BatchGuy
-In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
+In this tutorial, I will be showing you how to remux TV Show Blu-ray discs with BatchGuy
 
 ## Requirements
 <ul>
