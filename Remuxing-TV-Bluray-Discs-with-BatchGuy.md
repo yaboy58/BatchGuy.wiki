@@ -31,7 +31,7 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 
 3. On the Create eac3to Batch File, choose the location where you would like to save your eac3to batch file
 
-4. Choose whether you want BatchGuy to extract the files in a single directory or in a directory per episode, based upon the episode number you specify <b><i>(for this tutorial, directory per episode has been chosen)</i></b>
+4. Choose whether you want BatchGuy to extract the files in a single directory or in a directory per playlist, based upon the episode number you specify <b><i>(for this tutorial, directory per playlist has been chosen)</i></b>
 
 5. Check the Extract for Remux checkbox at the top of the screen and enter in the Series Name and all the other relevant informaton based upon the Remux Naming Convention Template you chose on the BatchGuy Settings Screen, the mkvemerge batch file location and the mkvmerge output directory 
 
@@ -63,7 +63,7 @@ In this tutorial, I will be showing you how to remux Blu-ray discs with BatchGuy
 <br>
 ![eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxEac3ToBatchFileDirectory.png)
 
-16. After the Blu-ray files have been extracted, find the extracted files (in this example a directory per episode) 
+16. After the Blu-ray files have been extracted, find the extracted files (in this example a directory per playlist) 
 <br>
 ![BatchGuy Episode Folders](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxEpisodeFoldersDirectory.png)
 <br><br>
