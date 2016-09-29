@@ -5,7 +5,7 @@ In this tutorial, I will be showing you how to remux movie Blu-ray discs with Ba
 <ul>
 <li>Windows 7, 8.1 x64 </li>
 <li>Microsoft .Net Framework 4.5+</li>
-<li>MKVToolNixGUI v8.6.0+</li>
+<li>mkvmerge</li>
 <li>eac3to</li>
 <li>Ripped Blu-ray discs</li>
 </ul>
