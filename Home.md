@@ -26,6 +26,7 @@ Blu-ray encoders typically follow a specific workflow when encoding.  The workfl
 2. Test different x264 and AviSynth settings on a sample of the extracted video
 3. Create AviSynth scripts for each extracted video
 4. Create x264 scripts for each extracted video
+5. Create mkvmerge scripts to mux each encoded video along with the selected audio, internal subtitles, external subtitles and chapters
 
 From this point of view, the encoder will generally not care what the extracted Blu-ray track names are as long as the tracks can be identified ie video01.mkv, chapters01.txt.  It is not until the x264 scripts are created that the encoder will care about the name of the encoded video files.
 
