@@ -54,7 +54,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 <br>
 ![eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEac3ToBatchFileDirectory.png)
 
-6. After the eac3to (.bat) file completes, you should see folders named e01, e02 etc etc containing the extracted Blu-ray tracks
+6. After the eac3to (.bat) file completes, you should see folders named episode01, episode02 etc etc containing the extracted Blu-ray tracks
 <br>
 ![Episode Folders](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEpisodeFolders.png)
 <br><br>
