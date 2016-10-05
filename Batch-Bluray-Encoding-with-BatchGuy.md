@@ -26,7 +26,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 </ul>
 
 ## Tutorial 
-1. Open up BatchGuy and choose Settings.  Ensure that all of the exe paths have been specified, set your default BluRay Title Info audio input/output mappings, and defaults for audio and subtitle language and mkvemerge.
+1. Open up BatchGuy and choose Settings.  Ensure that all of the exe paths have been specified, set your default BluRay Title Info audio input/output mappings, and defaults for audio and subtitle language and mkvemerge.  Once you are done, use the menu located at the top left corner of the screen to save your settings.
 <br>
 ![BatchGuy Settings Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png)
 
@@ -46,7 +46,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 <br>
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBlu-rayTitleInfoScreen.png)
 
-4. After you have completed entering all the summary item information, save the information by using the menu at the upper left part of the screen.  You will use the (.batchGuyEac3toSettings) throughout the BatchGuy encoding work flow.  After you have saved the information on the screen, press the Create eac3to Batch File button at the bottom of the Create eac3to Batch File Screen
+4. After you have completed entering all the summary item information, save the information by using the menu at the upper left part of the screen.  You will use the (.batchGuyEac3toSettings) throughout the BatchGuy encoding work flow.  After you have saved the information on the screen, press the Create eac3to Batch File and Create eac3to Batch File Screen menu items
 <br>
 ![Create eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateEac3ToBatchFileScreen.png)
 
@@ -68,7 +68,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 10. Once the screen has loaded, select the directory where you want the (.avs) files to be saved.  The Directory Type, (.mkv) Files Directory and Number of Files are already filled in based upon the information you provided on the Create eac3to Batch File Screen.  We chose Directory Per Playlist on the Create eac3to Batch File Screen, so when you start encoding your files, BatchGuy will expect to find the folder structure <b><i>output_directory\episode##</i></b> and a file <b><i>video##.mkv</i></b>.  If I would have chosen Single Directory on the Create eac3to Batch File Screen, BatchGuy would have expected to find a file <b><i>video##.mkv</i></b> in the eac3to output directory root
 
-11. Now, select a Video Filter and enter in AviSynth scripts into the AviSynth Template, save the (.batchGuyEac3toSettings) file and press the Create AviSynth (.avs) Files button at the bottom right of the screen.  You should now see(.avs) files created in the directory you chose.
+11. Now, select a Video Filter and enter in AviSynth scripts into the AviSynth Template, save the (.batchGuyEac3toSettings) file and press the Create AviSynth (.avs) Files menu item.  You should now see(.avs) files created in the directory you chose.
 <br><br>
 ![Create AviSynth Files Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateAviSynthFilesScreen.png)
 <br><br>
