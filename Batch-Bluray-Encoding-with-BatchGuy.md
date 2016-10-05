@@ -97,7 +97,7 @@ the Save (.log) file to a different directory checkbox and specify the directory
 <br><br>
 ![BluRay Title Info Screen with External Subtitles](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBluRayTitleInfoScreenWithExternalSubtitlesScreen.png)
 
-20. Next, enter the x264 scripts in the x264 Template text box and choose an x264 encode type.  These x264 settings will be applied to every (.avs) script in the batch.  When you are done, save the (batchGuyEac3toSettings) file and press the Create x264 Batch File button and then the Create mkvmerge Batch File button at the bottom right of the screen.  Navigate to the directory where the x264 batch file was created and double-click it to start encoding the batch
+20. Next, enter the x264 scripts in the x264 Template text box and choose an x264 encode type.  These x264 settings will be applied to every (.avs) script in the batch.  When you are done, save the (batchGuyEac3toSettings) file and press the Create x264 Batch File and Create mkvmerge Batch File menu items.  Navigate to the directory where the x264 batch file was created and double-click it to start encoding the batch
 <br>
 ![Create x264 Batch File Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateX264BatchFileScreen.png)
 <br><br>
