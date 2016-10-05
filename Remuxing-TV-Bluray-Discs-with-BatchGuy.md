@@ -57,7 +57,7 @@ In this tutorial, I will be showing you how to remux TV Show Blu-ray discs with 
 <br><br>
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxBlu-rayTitleInfoScreen.png)
 
-14. On the Create eac3to Batch File Screen, save the (.batchGuyEac3toSettings) file by using the menu located at the upper left corner of the screen and then click the Create eac3to Batch File button and then click the Create mkvmerge Batch File button on the bottom right of the screen
+14. On the Create eac3to Batch File Screen, save the (.batchGuyEac3toSettings) file by using the menu located at the upper left corner of the screen and then click the Create eac3to Batch File button and then click the Create mkvmerge Batch File menu items
 
 15. Find the eac3to (.bat) file BatchGuy created and double-click it to start extracting the Blu-ray tracks
 <br>
