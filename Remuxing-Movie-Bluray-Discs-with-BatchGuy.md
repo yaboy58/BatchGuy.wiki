@@ -48,7 +48,7 @@ In this tutorial, I will be showing you how to remux movie Blu-ray discs with Ba
 
 12. Enter the MKVToolNix Track Name, Language, Default Track Flag and Forced Track Flag on the right of the screen for each playlist<b></i>(BatchGuy will attempt to set the language automatically based upon the eac3to information.  If you chose not to enable audio and subtitle language defaults, the English audio default track flag will be defaulted to "yes" and all other audio and subtitles will be defaulted to "no" and the forced track flag will be set to "no")</i></b> 
 
-13. Next, if you need to add external subtitles, press the Add External Subtitle Button and choose the external subtitle language and spcify the location of the subtitle file and press save.  Once you have done thisa, press the update button on the bottom right of the BluRay Title Info Screen.  
+13. Next, if you need to add external subtitles, press the Add External Subtitle Button and choose the external subtitle language and spcify the location of the subtitle file and press save.  Once you have done this, press the update button on the bottom right of the BluRay Title Info Screen.  
 <br>
 ![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToRemuxMoviesExternalSubtitlesScreen.png)
 <br><br>
