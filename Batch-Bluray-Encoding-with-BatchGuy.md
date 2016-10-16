@@ -7,7 +7,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 <li>Microsoft .Net Framework 4.5+</li>
 <li>eac3to</li>
 <li>vfw4x264</li>
-<li>x264 (<i>Make sure x264 is in the same directory as vfw4x264</i>)</li>
+<li>x264 (<i><b>Make sure x264 is in the same directory as vfw4x264</b></i>)</li>
 <li>AviSynth 2.5+ and all relevant plugins</li>
 <li>mkvmerge</li>
 <li>Ripped Blu-ray discs</li>
