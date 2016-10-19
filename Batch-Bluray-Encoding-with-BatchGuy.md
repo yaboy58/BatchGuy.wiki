@@ -28,8 +28,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 ## Tutorial 
 1. Open up BatchGuy and choose Settings.  Ensure that all of the exe paths have been specified, set your default BluRay Title Info audio input/output mappings, and defaults for audio and subtitle language and mkvemerge.  Once you are done, use the menu located at the top left corner of the screen to save your settings.
 <br>
--![BatchGuy Settings Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png)
-
+<a href="https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png"><img src="https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png"></img></a>
 
 2. Open up BatchGuy and choose Create eac3to Batch File
 <ul>
