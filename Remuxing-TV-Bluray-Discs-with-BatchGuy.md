@@ -53,7 +53,6 @@ In this tutorial, I will be showing you how to remux TV Show Blu-ray discs with 
 
 13. Next, if you need to add external subtitles, press the Add External Subtitle Button and choose the external subtitle language and spcify the location of the subtitle file and press save.  Once you have done thisa, press the update button on the bottom right of the BluRay Title Info Screen.  
 <br>
-![]()
 <a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToRemuxExternalSubtitlesScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToRemuxExternalSubtitlesScreen.png" alt="Blu-ray Title Info Screen"></a>
 <br><br>
 <a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToRemuxBlu-rayTitleInfoScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToRemuxBlu-rayTitleInfoScreen.png" alt="Blu-ray Title Info Screen"></a>
