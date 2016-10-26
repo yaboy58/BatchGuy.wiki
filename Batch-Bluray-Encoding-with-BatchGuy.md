@@ -28,7 +28,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 ## Tutorial 
 1. Open up BatchGuy and choose Settings.  Ensure that all of the exe paths have been specified, set your default BluRay Title Info audio input/output mappings, and defaults for audio and subtitle language and mkvemerge.  Once you are done, use the menu located at the top left corner of the screen to save your settings.
 <br>
-<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png"></a>
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBatchGuySettingsScreen.png" alt="BatchGuy Settings Screen"></a>
 
 2. Open up BatchGuy and choose Create eac3to Batch File
 <ul>
@@ -44,21 +44,21 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 3. On this screen, you will enter the episode number <b><i>(you must tell BatchGuy the correct episode number)</i></b> and select video, audio, subtitles, chapters and specify mkvmerge options.  You can also add external subtitles but you probably want to do this later in the work flow.  After you have entered all relevant information, press the update button
 <br>
-![Blu-ray Title Info Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBlu-rayTitleInfoScreen.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBlu-rayTitleInfoScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBlu-rayTitleInfoScreen.png" alt="Blu-ray Title Info Screen"></a>
 
 4. After you have completed entering all the summary item information, save the information by using the menu at the upper left part of the screen.  You will use the (.batchGuyEac3toSettings) throughout the BatchGuy encoding work flow.  After you have saved the information on the screen, press the Create eac3to Batch File and Create eac3to Batch File Screen menu items
 <br>
-![Create eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateEac3ToBatchFileScreen.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateEac3ToBatchFileScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateEac3ToBatchFileScreen.png" alt="Create eac3to Batch File"></a>
 
 5. Find the eac3to (.bat) file BatchGuy created and double-click it to start extracting the Blu-ray tracks
 <br>
-![eac3to Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEac3ToBatchFileDirectory.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEac3ToBatchFileDirectory.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEac3ToBatchFileDirectory.png" alt="eac3to Batch File"></a>
 
 6. After the eac3to (.bat) file completes, you should see folders named episode01, episode02 etc etc containing the extracted Blu-ray tracks
 <br>
-![Episode Folders](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEpisodeFolders.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEpisodeFolders.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEpisodeFolders.png" alt="Episode Folders"></a>
 <br><br>
-![Inside Episode Folder](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeInsideEpisodeFolder.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeInsideEpisodeFolder.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeInsideEpisodeFolder.png" alt="Inside Episode Folder"></a>
 
 7. As an encoder, you will want to test different AviSynth and x264 settings on a sample of one of the video tracks, for brevity, this step will be skipped
 
@@ -72,11 +72,13 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 12. Now, select a Video Filter and enter in AviSynth scripts into the AviSynth Template, save the (.batchGuyEac3toSettings) file and press the Create AviSynth (.avs) Files and Create ffindex Batch File (optional) menu items.  You should now see(.avs) files created in the directory you chose.
 <br><br>
-![Create AviSynth Files Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateAviSynthFilesScreen.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateAviSynthFilesScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateAviSynthFilesScreen.png" alt="Create AviSynth Files Screen"></a>
 <br><br>
-![AviSynth Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeAviSynthFiles.png)
+
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeAviSynthFiles.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeAviSynthFiles.png" alt="AviSynth Files"></a>
 <br><br>
-![AviSynth Script](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeAviSynthScript.png)
+
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeAviSynthScript.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeAviSynthScript.png" alt="AviSynth Script"></a>
 
 13. Next, on the main menu, select Create x264 Batch File
 
@@ -93,21 +95,22 @@ the Save (.log) file to a different directory checkbox and specify the directory
 
 19. Next, if you need to add external subtitles, double-click on each episode to open the BluRay Title Info Screen.  Once the BluRay Title Info Screen is up, click on the Add External Subtitle button to open the External Subtitle Screen.  Enter the external subtitle language and specify the location of the external subtitle and press the save button.    On the BluRay Title Info Screen, enter in the appropriate mkvmerge options for the external subtitle.
 <br>
-![External Subtitles Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeExternalSubtitlesScreen.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeExternalSubtitlesScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeExternalSubtitlesScreen.png" alt="External Subtitles Screen"></a>
 <br><br>
-![BluRay Title Info Screen with External Subtitles](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeBluRayTitleInfoScreenWithExternalSubtitlesScreen.png)
+
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBluRayTitleInfoScreenWithExternalSubtitlesScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeBluRayTitleInfoScreenWithExternalSubtitlesScreen.png" alt="BluRay Title Info Screen with External Subtitles"></a>
 
 20. Next, enter the x264 scripts in the x264 Template text box and choose an x264 encode type.  These x264 settings will be applied to every (.avs) script in the batch.  When you are done, save the (batchGuyEac3toSettings) file and press the Create x264 Batch File and Create mkvmerge Batch File menu items.  Navigate to the directory where the x264 batch file was created and double-click it to start encoding the batch
 <br>
-![Create x264 Batch File Screen](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeCreateX264BatchFileScreen.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateX264BatchFileScreen.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeCreateX264BatchFileScreen.png" alt="Create x264 Batch File Screen"></a>
 <br><br>
-![x264 Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeX264BatchFile.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeX264BatchFile.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeX264BatchFile.png" alt="x264 Batch File"></a>
 
 21. After the x264 batch file has completed, you should see x264 rendered (.mkv) and (.log) files in the output directory you chose.  
-![Encode and Log Files](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeEncodeAndLogFiles.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEncodeAndLogFiles.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeEncodeAndLogFiles.png" alt="Encode and Log Files"></a>
 
 22. Next, navigate to the directory where the mkvmerge batch file was created and double-click it to start the mkvmerge muxing process.  After the mkvmerge batch file completes, you should see the muxed (.mkv) files in the mkvmerge output directory you specified on the Create eac3to Batch File Screen
 <br>
-![mkv Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeMKVMergeBatchFile.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeMKVMergeBatchFile.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeMKVMergeBatchFile.png" alt="mkv Batch File"></a>
 <br>
-![x264 Batch File](https://github.com/yaboy58/BatchGuy/blob/master/assets/HowToBatchEncodeMKVMergeFiles.png)
+<a href="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeMKVMergeFiles.png"><img src="https://raw.githubusercontent.com/yaboy58/BatchGuy/master/assets/HowToBatchEncodeMKVMergeFiles.png" alt="x264 Batch File"></a>
