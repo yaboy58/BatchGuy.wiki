@@ -3,7 +3,7 @@ In this tutorial, I will be demonstrating how to use BatchGuy to help assist you
 
 ## Requirements
 <ul>
-<li>Windows 7, 8.1 x64 </li>
+<li>Windows 7, 8, 10 </li>
 <li>Microsoft .Net Framework 4.5+</li>
 <li>eac3to</li>
 <li>vfw4x264</li>
