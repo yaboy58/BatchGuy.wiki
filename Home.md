@@ -75,6 +75,6 @@ Unzip the BatchGuy folder to any location of your choosing.  With the introducti
 * Blu-ray discs
 * eac3to
 * Microsoft .Net Framework 4.5+
-* Windows 7, 8, 10 x64 
+* Windows 7, 8, 10
 * vfw4x264 <b>(required only for encoding)</b>
 * x264 <b>(required only for encoding)</b>
