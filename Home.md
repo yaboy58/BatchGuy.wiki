@@ -5,7 +5,7 @@
 After you have extracted all of your files using the eac3to Batch File that BatchGuy created, BatchGuy will allow you create AviSynth Script files (.avs) for all of your extracted video streams (.mkv).  You just tell BatchGuy where you would like to output the scripts, specify some limited AviSynth syntax for each video ie cropping, resizing etc etc and how many video streams (.mkv) you have.  BatchGuy will then create an AviSynth Script file for each video stream ie video01.avs, video02.avs etc etc and each script file will have the same AviSynth syntax.
 
 <b>The video stream (.mkv) location for the video filter you choose will be set to:</b>
-* <i>output_directory_selected\episode##\video##.mkv</i>, for <u>Directory Per Playlist</u> (<b>if you chosen to remux for a movie, the folder name will be movie##</b>)
+* <i>output_directory_selected\episode##\video##.mkv</i>, for <u>Directory Per Playlist</u> (<b>if you chose to remux for a movie, the folder name will be movie##</b>)
 * <i>output_directory_selected\video##.mkv</i>, for <u>Single Directory</u>
 
 
